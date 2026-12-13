@@ -1,0 +1,8 @@
+REPLACE THIS FILE before submitting.
+
+Paste the complete, unedited copy of the Muse chat session used for
+this assessment into a file in this prompts/ folder (for example
+prompts/muse-chat.md), exactly as it happened. Do not summarise or
+edit it - the assessment says summarised or edited history may lead to
+immediate rejection. You may redact credentials, personal information
+and local file paths. Then delete this placeholder file.
