@@ -131,9 +131,21 @@ tests/test_api.py::test_cannot_cancel_someone_elses_booking PASSED
 
 ## Screenshots
 
-<!-- Add screenshots of the running application here:
-     login page, events dashboard, booking flow, My Bookings page,
-     and the admin add-event form. -->
+### Login
+
+![Login page](docs/screenshots/login.png)
+
+### Events dashboard
+
+![Events dashboard](docs/screenshots/events.png)
+
+### My Bookings
+
+![My Bookings page](docs/screenshots/my-bookings.png)
+
+### Admin view (add / update / delete events, add seats)
+
+![Admin view](docs/screenshots/admin.png)
 
 ## My AI Usage
 
