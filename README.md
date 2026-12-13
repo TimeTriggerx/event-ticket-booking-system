@@ -149,6 +149,41 @@ tests/test_api.py::test_cannot_cancel_someone_elses_booking PASSED
 
 ## My AI Usage
 
-<!-- TODO (Bhuvaneshwar): write this section yourself - which AI tools
-     you used, how you used them, and your reflection on how AI impacted
-     your workflow. The assessment requires this section. -->
+**Tool used:** Muse (Meta AI), my personal AI assistant. I did not use
+any other AI tool for this kata.
+
+**How I used it:**
+
+- I shared the assessment PDF with Muse on the evening of the
+  deadline and asked it to help me complete the kata. It read the
+  requirements and proposed the stack - Python + FastAPI + SQLite
+  backend and a React + Tailwind frontend - based on the languages I
+  already know.
+- Muse generated the code: the FastAPI backend (JWT auth, events CRUD
+  and search, bookings with seat accounting), the pytest test suite
+  covering the business rules, the React single-page frontend, a seed
+  script with demo data, and the first draft of this README.
+- Muse ran the test suite (21 tests, all passing) and a live smoke
+  test of the API, and reported the results to me before I accepted
+  the code.
+- I created the GitHub repository myself and granted Muse access to
+  it. Muse pushed the work in staged commits (tests first, then
+  backend, then frontend, then docs) with my approval on each push,
+  took the application screenshots, and uploaded them through my
+  browser.
+- When Muse first drafted this AI-usage section for me, I asked it to
+  remove the draft so I could write it personally; in the end, due to
+  the deadline, I asked it to write the full section and I reviewed it
+  before submitting.
+- The complete, unedited chat history of the session is in the
+  `prompts/` folder.
+
+**Reflection:** Using an AI assistant let me build a full-stack
+application in one evening and spend my time on decisions and
+verification instead of boilerplate. The biggest risk I noticed is
+submitting code I cannot explain, so before the interview I am reading
+through the backend - especially the JWT auth flow, the
+seat-accounting logic on booking and cancellation, and how each
+business rule is enforced and tested. AI sped up the mechanical parts;
+understanding the code and standing behind it is still my
+responsibility.
